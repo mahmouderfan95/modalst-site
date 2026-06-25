@@ -1,0 +1,29 @@
+/node_modules
+/vendor
+
+# Storage
+/public/storage
+/storage/*.key
+/storage/debugbar
+/storage/framework/*
+/storage/logs/*
+!/storage/app/public/.gitignore
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Cache
+/bootstrap/cache/*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea
+.vscode
